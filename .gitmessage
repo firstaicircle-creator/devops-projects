@@ -1,0 +1,6 @@
+# <type>(<scope>): <summary, imperative, <= 50 chars>
+#
+# Why this change (wrap at 72 chars):
+#
+# types: feat fix docs chore refactor test ci
+# scopes: docker, bonus-notes, repo, <topic>
