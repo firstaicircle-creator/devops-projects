@@ -1,4 +1,4 @@
-# Extra notes
+# Bonus notes
 
 Short illustrated revision notes, one PDF per topic. Each page covers one idea and the trap to watch for.
 
