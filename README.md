@@ -7,7 +7,7 @@ Each project has its own README, a dated work journal, the real command history,
 | --- | --- | --- |
 | [Docker](docker/) | To be added | Planned |
 
-Short illustrated revision notes for each topic are in [`extra-notes/`](extra-notes/).
+Short illustrated revision notes for each topic are in [`bonus-notes/`](bonus-notes/).
 
 ## How each project is documented
 
