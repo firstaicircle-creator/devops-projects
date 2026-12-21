@@ -5,7 +5,9 @@ Each project has its own README, a dated work journal, the real command history,
 
 | Topic | Projects | Status |
 | --- | --- | --- |
-| [Docker](docker/) | Revision Quiz app, grown one Docker idea at a time | In progress |
+| [Docker](docker/) | To be added | Planned |
+
+Short illustrated revision notes for each topic are in [`extra-notes/`](extra-notes/).
 
 ## How each project is documented
 
