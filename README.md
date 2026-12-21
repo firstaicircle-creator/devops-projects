@@ -23,6 +23,10 @@ Short illustrated revision notes for each topic are in [`bonus-notes/`](bonus-no
 
 A blank copy lives in [`_template/`](_template/).
 
+## Workflow
+
+Branches, commit messages and pull requests follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Notes
 
 - Projects are my own designs, written in my own words.
